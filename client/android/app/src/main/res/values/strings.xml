@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Boarding Houses Lusaka</string>
+    <string name="title_activity_main">Boarding Houses Lusaka</string>
+    <string name="package_name">com.boardinghouses.lusaka</string>
+    <string name="custom_url_scheme">com.boardinghouses.lusaka</string>
+</resources>
